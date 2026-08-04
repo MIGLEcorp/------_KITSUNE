@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KITSUNE — ресторан японской кухни в Москве. Доставка суши, роллов и горячих блюд за 60 минут.">
+    <title>KITSUNE — ресторан японской кухни | Доставка в Москве</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ==================== Шапка ==================== -->
+<header class="header">
+    <div class="container">
+        <a class="logo" href="index.html">
+            <span class="logo-mark">🦊</span>KITSUNE
+        </a>
+
+        <nav class="nav">
+            <a class="is-active" href="index.html">Меню</a>
+            <a href="about_us.html">О нас</a>
+            <a href="promotions.html">Акции</a>
+            <a href="news.html">Новости</a>
+            <a href="contact.html">Контакты</a>
+        </nav>
+
+        <div class="header-tools">
+            <button class="icon-btn" type="button" id="searchToggle" title="Поиск">🔍</button>
+            <a class="icon-btn icon-link" href="php/cart.php" title="Корзина">🛒</a>
+            <span class="cart-count">3</span>
+            <button class="icon-btn" type="button" id="burgerToggle" title="Меню">☰</button>
+        </div>
+    </div>
+</header>
+
+<!-- Окно бургер-меню -->
+<div class="burger-panel" id="burgerPanel">
+    <a href="index.html">Меню ресторана</a>
+    <a href="about_us.html">О компании</a>
+    <a href="promotions.html">Акции и спецпредложения</a>
+    <a href="news.html">Новости</a>
+    <a href="contact.html">Контакты</a>
+    <a href="php/login.php">Личный кабинет</a>
+</div>
+
+<!-- Окно поиска -->
+<div class="search-panel" id="searchPanel">
+    <div class="container">
+        <form class="search-form" action="php/found.php" method="get">
+            <input type="text" name="q" placeholder="Введите название блюда, например «Филадельфия»" aria-label="Поиск блюда">
+            <button class="btn btn-solid" type="submit">Найти</button>
+            <button class="btn" type="button" id="searchClose">Закрыть</button>
+        </form>
+    </div>
+</div>
+
+<!-- ==================== Интро ==================== -->
+<section class="intro">
+    <div class="container intro-grid">
+        <div>
+            <span class="tag">Доставка за 60 минут</span>
+            <h1>Настоящая японская кухня у вас дома</h1>
+            <p>Готовим на открытой кухне из охлаждённой рыбы. Собираем заказ в два клика и привозим по Москве и области.</p>
+
+            <form class="address-form" action="php/order.php" method="post">
+                <input type="text" name="address" placeholder="Укажите адрес доставки" aria-label="Адрес доставки">
+                <button class="btn btn-solid" type="submit">Проверить зону</button>
+            </form>
+
+            <div class="intro-stats">
+                <div><b>140+</b><span>позиций в меню</span></div>
+                <div><b>4.9</b><span>рейтинг гостей</span></div>
+                <div><b>6</b><span>филиалов в Москве</span></div>
+            </div>
+        </div>
+
+        <div class="offer-card">
+            <span class="tag">Спецпредложение недели</span>
+            <h3>Сет «Кицунэ» — 32 кусочка</h3>
+            <div class="price">1 690 ₽</div>
+            <p>Четыре вида роллов, мисо-суп и соусы в подарок. Скидка 30 % при заказе от 2 000 ₽.</p>
+            <a class="btn btn-solid" href="promotions.html">Смотреть акцию</a>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== Меню ==================== -->
+<main>
+<section class="section" id="menu">
+    <div class="container">
+        <div class="section-head">
+            <div>
+                <span class="tag">Меню</span>
+                <h2>Выберите блюдо</h2>
+                <p>Каждая позиция готовится после оформления заказа — мы не используем заготовки.</p>
+            </div>
+        </div>
+
+        <div class="categories">
+            <button class="category is-active" type="button">Все блюда</button>
+            <button class="category" type="button">Роллы</button>
+            <button class="category" type="button">Суши</button>
+            <button class="category" type="button">Горячее</button>
+            <button class="category" type="button">Супы</button>
+            <button class="category" type="button">Напитки</button>
+            <select class="filter" aria-label="Сортировка">
+                <option>Сначала популярные</option>
+                <option>Сначала дешёвые</option>
+                <option>Сначала дорогие</option>
+            </select>
+        </div>
+
+        <div class="dishes">
+            <article class="dish">
+                <div class="dish-photo">🍣<span class="badge">Хит</span></div>
+                <div class="dish-body">
+                    <h3>Филадельфия классик</h3>
+                    <p class="cut-text">Лосось, сливочный сыр, огурец, рис, нори. 8 кусочков, 240 г.</p>
+                    <div class="dish-foot">
+                        <span class="dish-price">690 ₽</span>
+                        <button class="btn btn-sm btn-solid" type="button">В корзину</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="dish">
+                <div class="dish-photo">🍥<span class="badge badge-gold">Новинка</span></div>
+                <div class="dish-body">
+                    <h3>Ролл «Кицунэ»</h3>
+                    <p class="cut-text">Тунец, авокадо, унаги-соус, кунжут. Фирменная позиция шефа, 260 г.</p>
+                    <div class="dish-foot">
+                        <span class="dish-price">740 ₽</span>
+                        <button class="btn btn-sm btn-solid" type="button">В корзину</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="dish">
+                <div class="dish-photo">🍤</div>
+                <div class="dish-body">
+                    <h3>Темпура с креветкой</h3>
+                    <p class="cut-text">Тигровая креветка в хрустящем кляре, соус свит-чили, 210 г.</p>
+                    <div class="dish-foot">
+                        <span class="dish-price">620 ₽</span>
+                        <button class="btn btn-sm btn-solid" type="button">В корзину</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="dish">
+                <div class="dish-photo">🍜<span class="badge">Острое</span></div>
+                <div class="dish-body">
+                    <h3>Рамен «Тонкоцу»</h3>
+                    <p class="cut-text">Наваристый свиной бульон, чашу, маринованное яйцо, нори, 450 мл.</p>
+                    <div class="dish-foot">
+                        <span class="dish-price">590 ₽</span>
+                        <button class="btn btn-sm btn-solid" type="button">В корзину</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="dish">
+                <div class="dish-photo">🥟</div>
+                <div class="dish-body">
+                    <h3>Гёдза с курицей</h3>
+                    <p class="cut-text">Обжаренные японские пельмени, 6 штук, соус понзу в комплекте.</p>
+                    <div class="dish-foot">
+                        <span class="dish-price">450 ₽</span>
+                        <button class="btn btn-sm btn-solid" type="button">В корзину</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="dish">
+                <div class="dish-photo">🍚</div>
+                <div class="dish-body">
+                    <h3>Удон с говядиной</h3>
+                    <p class="cut-text">Пшеничная лапша вок, мраморная говядина, овощи, соус терияки.</p>
+                    <div class="dish-foot">
+                        <span class="dish-price">670 ₽</span>
+                        <button class="btn btn-sm btn-solid" type="button">В корзину</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="dish">
+                <div class="dish-photo">🍲</div>
+                <div class="dish-body">
+                    <h3>Мисо-суп</h3>
+                    <p class="cut-text">Паста мисо, тофу, водоросли вакамэ, зелёный лук, 300 мл.</p>
+                    <div class="dish-foot">
+                        <span class="dish-price">290 ₽</span>
+                        <button class="btn btn-sm btn-solid" type="button">В корзину</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="dish">
+                <div class="dish-photo">🍵</div>
+                <div class="dish-body">
+                    <h3>Чай сенча</h3>
+                    <p class="cut-text">Японский зелёный чай в чайнике на две персоны, 600 мл.</p>
+                    <div class="dish-foot">
+                        <span class="dish-price">320 ₽</span>
+                        <button class="btn btn-sm btn-solid" type="button">В корзину</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== Последние новости ==================== -->
+<section class="section section-soft">
+    <div class="container">
+        <div class="section-head">
+            <div>
+                <span class="tag">Latest news</span>
+                <h2>Последние новости</h2>
+            </div>
+            <a class="btn" href="news.html">Все новости</a>
+        </div>
+
+        <div class="news-list">
+            <article class="news-card">
+                <div class="news-photo">🏮</div>
+                <div class="news-body">
+                    <span class="news-date">12 МАРТА 2025</span>
+                    <h3 class="cut-title">Открыли шестой филиал KITSUNE на Павелецкой набережной</h3>
+                    <a class="btn btn-sm" href="news.html">Читать</a>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <div class="news-photo">🌸</div>
+                <div class="news-body">
+                    <span class="news-date">28 ФЕВРАЛЯ 2025</span>
+                    <h3 class="cut-title">Сезонное меню ханами: пять весенних позиций от шеф-повара</h3>
+                    <a class="btn btn-sm" href="news.html">Читать</a>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <div class="news-photo">🚴</div>
+                <div class="news-body">
+                    <span class="news-date">05 ФЕВРАЛЯ 2025</span>
+                    <h3 class="cut-title">Сократили среднее время доставки по центру Москвы до 42 минут</h3>
+                    <a class="btn btn-sm" href="news.html">Читать</a>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== Загрузка приложения ==================== -->
+<section class="section app">
+    <div class="container app-grid">
+        <div class="app-text">
+            <span class="tag">Download our app</span>
+            <h2>Мобильное приложение KITSUNE</h2>
+            <p>Копите бонусы с каждого заказа, следите за курьером на карте и повторяйте любимый заказ одной кнопкой.</p>
+            <div class="app-buttons">
+                <a class="btn btn-solid" href="#">App Store</a>
+                <a class="btn btn-solid" href="#">Google Play</a>
+            </div>
+        </div>
+        <div class="qr"></div>
+    </div>
+</section>
+</main>
+
+<!-- ==================== Подвал ==================== -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <a class="logo" href="index.html"><span class="logo-mark">🦊</span>KITSUNE</a>
+                <div class="socials">
+                    <a class="social" href="#" title="Telegram">✈</a>
+                    <a class="social" href="#" title="VK">В</a>
+                    <a class="social" href="#" title="YouTube">▶</a>
+                </div>
+            </div>
+            <div>
+                <h4>Разделы</h4>
+                <ul>
+                    <li><a href="index.html">Меню</a></li>
+                    <li><a href="about_us.html">О нас</a></li>
+                    <li><a href="promotions.html">Акции</a></li>
+                    <li><a href="news.html">Новости</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Помощь</h4>
+                <ul>
+                    <li><a href="contact.html">Контакты</a></li>
+                    <li><a href="about_us.html">Вопросы и ответы</a></li>
+                    <li><a href="#">Условия доставки</a></li>
+                    <li><a href="#">Оплата</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <ul>
+                    <li>+7 (495) 120-45-45</li>
+                    <li>order@kitsune.ru</li>
+                    <li>Москва, Павелецкая наб., 8</li>
+                    <li>Ежедневно 10:00 — 23:00</li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">© 2025 KITSUNE. Учебный проект по ПМ.09</div>
+    </div>
+</footer>
+
+<script src="js/hidden_text.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

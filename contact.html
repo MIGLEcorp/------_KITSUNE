@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Контакты ресторана японской кухни KITSUNE: адреса филиалов, телефон и форма обратной связи.">
+    <title>Контакты — KITSUNE</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container">
+        <a class="logo" href="index.html"><span class="logo-mark">🦊</span>KITSUNE</a>
+        <nav class="nav">
+            <a href="index.html">Меню</a>
+            <a href="about_us.html">О нас</a>
+            <a href="promotions.html">Акции</a>
+            <a href="news.html">Новости</a>
+            <a class="is-active" href="contact.html">Контакты</a>
+        </nav>
+        <div class="header-tools">
+            <button class="icon-btn" type="button" id="searchToggle" title="Поиск">🔍</button>
+            <a class="icon-btn icon-link" href="php/cart.php" title="Корзина">🛒</a>
+            <span class="cart-count">3</span>
+            <button class="icon-btn" type="button" id="burgerToggle" title="Меню">☰</button>
+        </div>
+    </div>
+</header>
+
+<div class="burger-panel" id="burgerPanel">
+    <a href="index.html">Меню ресторана</a>
+    <a href="about_us.html">О компании</a>
+    <a href="promotions.html">Акции и спецпредложения</a>
+    <a href="news.html">Новости</a>
+    <a href="contact.html">Контакты</a>
+    <a href="php/login.php">Личный кабинет</a>
+</div>
+
+<div class="search-panel" id="searchPanel">
+    <div class="container">
+        <form class="search-form" action="php/found.php" method="get">
+            <input type="text" name="q" placeholder="Введите название блюда" aria-label="Поиск блюда">
+            <button class="btn btn-solid" type="submit">Найти</button>
+            <button class="btn" type="button" id="searchClose">Закрыть</button>
+        </form>
+    </div>
+</div>
+
+<section class="page-head">
+    <div class="container">
+        <p class="breadcrumbs">Главная — Контакты</p>
+        <h1>Контакты и доставка</h1>
+    </div>
+</section>
+
+<main>
+<section class="section">
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <span class="tag">Как мы работаем</span>
+                <h2>Доставка по Москве и области</h2>
+                <p>Принимаем заказы ежедневно с 10:00 до 23:00. Доставка в пределах ТТК занимает в среднем 42 минуты, за МКАД — до 90 минут. При заказе от 1 500 ₽ доставка бесплатная.</p>
+
+                <div class="contact-row">
+                    <span>📞</span>
+                    <div><b>+7 (495) 120-45-45</b><span>Единый номер службы доставки</span></div>
+                </div>
+                <div class="contact-row">
+                    <span>✉</span>
+                    <div><b>order@kitsune.ru</b><span>Заказы, отзывы и предложения</span></div>
+                </div>
+                <div class="contact-row">
+                    <span>📍</span>
+                    <div><b>Москва, Павелецкая наб., 8</b><span>Главный ресторан и производство</span></div>
+                </div>
+                <div class="contact-row">
+                    <span>🕐</span>
+                    <div><b>Ежедневно 10:00 — 23:00</b><span>Приём заказов до 22:30</span></div>
+                </div>
+
+                <div class="map">
+                    <span class="map-pin pin-1">Павелецкая наб., 8</span>
+                    <span class="map-pin pin-2">Мясницкая ул., 24</span>
+                    <span class="map-pin pin-3">Ленинский пр-т, 62</span>
+                </div>
+            </div>
+
+            <form class="feedback" action="php/feedback.php" method="post" id="feedbackForm" novalidate>
+                <span class="tag">Обратная связь</span>
+                <h2>Напишите нам</h2>
+
+                <div class="field">
+                    <label for="name">Имя</label>
+                    <input type="text" id="name" name="name" placeholder="Как к вам обращаться">
+                    <span class="error">Укажите имя (не менее двух символов)</span>
+                </div>
+
+                <div class="field">
+                    <label for="phone">Телефон</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__">
+                    <span class="error">Введите телефон в формате +7XXXXXXXXXX</span>
+                </div>
+
+                <div class="field">
+                    <label for="branch">Филиал</label>
+                    <select id="branch" name="branch">
+                        <option>Павелецкая набережная, 8</option>
+                        <option>Мясницкая улица, 24</option>
+                        <option>Ленинский проспект, 62</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="message">Сообщение</label>
+                    <textarea id="message" name="message" placeholder="Опишите вопрос или пожелание"></textarea>
+                    <span class="error">Сообщение должно содержать не менее 10 символов</span>
+                </div>
+
+                <button class="btn btn-solid" type="submit">Отправить</button>
+            </form>
+        </div>
+    </div>
+</section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <a class="logo" href="index.html"><span class="logo-mark">🦊</span>KITSUNE</a>
+                <div class="socials">
+                    <a class="social" href="#" title="Telegram">✈</a>
+                    <a class="social" href="#" title="VK">В</a>
+                    <a class="social" href="#" title="YouTube">▶</a>
+                </div>
+            </div>
+            <div>
+                <h4>Разделы</h4>
+                <ul>
+                    <li><a href="index.html">Меню</a></li>
+                    <li><a href="about_us.html">О нас</a></li>
+                    <li><a href="promotions.html">Акции</a></li>
+                    <li><a href="news.html">Новости</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Помощь</h4>
+                <ul>
+                    <li><a href="contact.html">Контакты</a></li>
+                    <li><a href="about_us.html">Вопросы и ответы</a></li>
+                    <li><a href="#">Условия доставки</a></li>
+                    <li><a href="#">Оплата</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <ul>
+                    <li>+7 (495) 120-45-45</li>
+                    <li>order@kitsune.ru</li>
+                    <li>Москва, Павелецкая наб., 8</li>
+                    <li>Ежедневно 10:00 — 23:00</li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">© 2025 KITSUNE. Учебный проект по ПМ.09</div>
+    </div>
+</footer>
+
+<script src="js/validation.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
